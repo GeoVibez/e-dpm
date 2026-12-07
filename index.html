@@ -179,7 +179,6 @@
   .bar .brand-logo { width:32px; height:32px; border-radius:8px; padding:2px; box-shadow:none; }
   .bar .nama { font-weight:700; }
   .bar .ruang { flex:1; }
-  .bar .petua { opacity:.65; }
   .bar button, .bar a { background:rgba(255,255,255,.08); color:#fff; border:1px solid rgba(255,255,255,.18);
     border-radius:7px; padding:6px 10px; font-size:12px; cursor:pointer; text-decoration:none; font-family:inherit; }
   .bar button:hover, .bar a:hover { background:rgba(255,255,255,.16); }
@@ -209,7 +208,6 @@
     .aliran { padding:0 5vw; }
     .nav a.kecil { display:none; }
     .cta .btn { width:100%; justify-content:center; }
-    .bar .petua { display:none; }
     .kpi { grid-template-columns:repeat(2, 1fr); }
     .kpi b { font-size:19px; }
     .jab-baris { grid-template-columns:86px 1fr 32px; }
@@ -233,7 +231,6 @@
         <div class="brand-logo"><img data-logo alt="Logo MBS"></div>
         <div>e-DPM<small>Majlis Bandaraya Seremban</small></div>
       </div>
-      <a class="kecil" href="#" data-tab-baharu>Buka di tab baharu ↗</a>
     </nav>
 
     <div class="hero-grid">
@@ -243,7 +240,6 @@
         <p class="lead">e-DPM menghimpunkan minit mesyuarat, maklum balas jabatan dan status tindakan dalam satu dashboard. Urus setia tahu siapa sudah menjawab, siapa belum, dan perkara mana yang lewat.</p>
         <div class="cta">
           <button class="btn btn-merah magnet" id="btnMasuk">Masuk Sistem <span class="anak">→</span></button>
-          <a class="btn btn-garis" href="#" data-tab-baharu>Buka di tab baharu</a>
         </div>
       </div>
 
@@ -337,8 +333,6 @@
     <div class="brand-logo"><img data-logo alt="Logo MBS"></div>
     <span class="nama">e-DPM</span>
     <span class="ruang"></span>
-    <span class="petua">Paparan tak keluar?</span>
-    <a href="#" data-tab-baharu>Tab baharu ↗</a>
     <button id="btnKembali">✕ Tutup</button>
   </div>
   <div class="bingkai">
@@ -563,7 +557,6 @@
 
   /* ================== Buka / tutup sistem (iframe) ================== */
   const sistem = $('sistem'), iframe = $('bingkaiGas'), muat = $('muat');
-  document.querySelectorAll('[data-tab-baharu]').forEach(a => { a.href = GAS_URL; a.target = '_blank'; a.rel = 'noopener'; });
 
   function bukaSistem() {
     if (!iframe.src) {
